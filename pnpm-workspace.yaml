@@ -16,7 +16,7 @@ catalog:
   "@heroui/styles": 3.2.6
   "@internationalized/date": 3.12.4
   "@lingual/i18n-check": 0.9.5
-  "@msw/playwright": 0.7.0
+  "@msw/playwright": 0.6.7
   "@next/bundle-analyzer": 16.4.6
   "@playwright/test": 1.65.0
   "@radix-ui/react-toggle-group": 1.2.1
