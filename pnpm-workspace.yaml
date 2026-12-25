@@ -21,10 +21,10 @@ catalog:
   "@playwright/test": 1.65.0
   "@radix-ui/react-toggle-group": 1.2.1
   "@sentry/nextjs": 11.12.0
-  "@storybook/addon-docs": 10.6.7
-  "@storybook/addon-links": 10.6.7
-  "@storybook/addon-themes": 10.6.7
-  "@storybook/nextjs": 10.6.7
+  "@storybook/addon-docs": 11.0.5
+  "@storybook/addon-links": 11.0.5
+  "@storybook/addon-themes": 11.0.5
+  "@storybook/nextjs": 11.0.5
   "@tailwindcss/postcss": 4.3.5
   "@tanstack/react-query": 5.107.1
   "@testing-library/dom": 10.4.2
@@ -63,7 +63,7 @@ catalog:
   rehype-pretty-code: 0.14.6
   server-only: 0.0.1
   shiki: 4.6.0
-  storybook: 10.6.7
+  storybook: 11.0.5
   tailwind-merge: 3.7.0
   tailwindcss: 4.3.3
   tsx: 4.23.15
