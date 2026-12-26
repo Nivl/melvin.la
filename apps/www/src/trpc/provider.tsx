@@ -1,6 +1,6 @@
 import type { QueryClient } from "@tanstack/react-query";
 import { QueryClientProvider } from "@tanstack/react-query";
-import { createTRPCClient, httpBatchLink } from "@trpc/client";
+import { createTRPCClient, httpBatchLink, routerType } from "@trpc/client";
 import { useState } from "react";
 
 import { getWindow } from "#shared/utils/window";
@@ -51,12 +51,13 @@ export function TRPCReactProvider(
 
   // eslint-disable-next-line react/hook-use-state
   const [trpcClient] = useState(() =>
-    createTRPCClient<AppRouter>({
+    createTRPCClient({
       links: [
         httpBatchLink({
           url: getUrl(),
         }),
       ],
+      router: routerType<AppRouter>(),
     }),
   );
 

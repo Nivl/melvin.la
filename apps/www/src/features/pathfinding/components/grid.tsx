@@ -291,8 +291,7 @@ export function PathfindingGrid({
           const isEnd = end[0] === ri && end[1] === ci;
           const effectiveState = isStart ? "start" : isEnd ? "end" : cellState;
           const isHovered = rowHover === ri && colHover === ci;
-          const isFocused =
-            focusedCell !== undefined && focusedCell[0] === ri && focusedCell[1] === ci;
+          const isFocused = focusedCell?.[0] === ri && focusedCell[1] === ci;
 
           return (
             <div
