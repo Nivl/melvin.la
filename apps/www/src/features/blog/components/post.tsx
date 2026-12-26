@@ -99,7 +99,7 @@ export function Post({ post }: { post: BlogPost }) {
         <Image
           className="mt-4"
           src={`/assets/blog/${post.slug}/${post.image}${post.imageHash ? `?v=${post.imageHash}` : ""}`}
-          priority
+          preload
           width={1200}
           height={630}
           alt={post.title}
