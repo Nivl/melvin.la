@@ -12,8 +12,8 @@ allowBuilds:
 blockExoticSubdeps: true
 catalog:
   "@chromatic-com/storybook": 5.6.0
-  "@heroui/react": 3.2.6
-  "@heroui/styles": 3.2.6
+  "@heroui/react": 3.2.9
+  "@heroui/styles": 3.2.9
   "@internationalized/date": 3.12.4
   "@lingual/i18n-check": 0.9.5
   "@msw/playwright": 0.7.0
@@ -64,8 +64,8 @@ catalog:
   server-only: 0.0.1
   shiki: 4.6.0
   storybook: 11.0.5
-  tailwind-merge: 3.7.0
-  tailwindcss: 4.3.3
+  tailwind-merge: 3.7.3
+  tailwindcss: 4.3.5
   tsx: 4.23.15
   turbo: 2.11.10
   typescript: 7.0.2
