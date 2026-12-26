@@ -53,8 +53,8 @@ catalog:
   next: 16.5.1
   next-intl: 4.17.2
   next-mdx-remote: 6.0.0
-  oxfmt: 0.70.0
-  oxlint: 1.80.0
+  oxfmt: 0.82.0
+  oxlint: 1.97.0
   oxlint-tsgolint: 7.0.2009
   postcss: 8.5.35
   react: 19.3.1
