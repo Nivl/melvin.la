@@ -8,7 +8,7 @@ import { cleanup } from "@testing-library/react";
 import { ThemeProvider, useTheme } from "../src/index";
 import { ThemeProviderProps } from "../src/types";
 
-let originalLocalStorage: Storage;
+let originalLocalStorageDescriptor: PropertyDescriptor | undefined;
 const localStorageMock: Storage = (() => {
   let store: Record<string, string> = {};
 
@@ -70,8 +70,12 @@ function setDeviceTheme(theme: "light" | "dark") {
 
 beforeAll(() => {
   // Create mocks of localStorage getItem and setItem functions
-  originalLocalStorage = window.localStorage;
-  window.localStorage = localStorageMock;
+  originalLocalStorageDescriptor = Object.getOwnPropertyDescriptor(window, "localStorage");
+  Object.defineProperty(window, "localStorage", {
+    value: localStorageMock,
+    configurable: true,
+    writable: true,
+  });
 });
 
 beforeEach(() => {
@@ -91,7 +95,9 @@ afterEach(() => {
 });
 
 afterAll(() => {
-  window.localStorage = originalLocalStorage;
+  if (originalLocalStorageDescriptor) {
+    Object.defineProperty(window, "localStorage", originalLocalStorageDescriptor);
+  }
 });
 
 function makeWrapper(props: ThemeProviderProps) {
